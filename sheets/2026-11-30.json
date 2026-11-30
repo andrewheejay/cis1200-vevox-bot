@@ -1,0 +1,29 @@
+{
+  "lecture": 36,
+  "day": "2026-11-30",
+  "pages": 24,
+  "source": "parser",
+  "polls": [
+    {
+      "page": 12,
+      "choices": 2,
+      "answer": 1,
+      "kind": "graded",
+      "q": "True or False: It is possible to fill in the hole marked __??__ so that, when"
+    },
+    {
+      "page": 13,
+      "choices": 2,
+      "answer": 1,
+      "kind": "graded",
+      "q": "True or False: It is possible to fill in the hole marked __??__ so that, when"
+    },
+    {
+      "page": 15,
+      "choices": 3,
+      "answer": 1,
+      "kind": "graded",
+      "q": "How does the user"
+    }
+  ]
+}
