@@ -1,0 +1,29 @@
+{
+  "lecture": 38,
+  "day": "2026-12-07",
+  "pages": 42,
+  "source": "parser",
+  "polls": [
+    {
+      "page": 8,
+      "choices": 9,
+      "answer": 1,
+      "kind": "graded",
+      "q": "Which homework assignment this"
+    },
+    {
+      "page": 9,
+      "choices": 9,
+      "answer": 1,
+      "kind": "graded",
+      "q": "Which homework assignment this"
+    },
+    {
+      "page": 11,
+      "choices": 4,
+      "answer": 1,
+      "kind": "graded",
+      "q": "Concept: Design Recipe"
+    }
+  ]
+}
